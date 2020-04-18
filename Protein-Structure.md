@@ -1,0 +1,1 @@
+* https://www.wwpdb.org/ftp/pdb-ftp-sites
